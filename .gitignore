@@ -1,0 +1,17 @@
+ckpts/
+CHECKPOINT/
+data/__pycache__/
+data/data/
+data/data_preprocess/
+data/MathVista/
+data/mm-vet/
+data/mmbench/
+data/mme/
+data/MMMU/
+data/MMVP/
+vis_results/
+wandb/
+results/
+outputs/
+mmdetection/
+__pycache__/
